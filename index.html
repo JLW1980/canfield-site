@@ -1,0 +1,520 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Canfield landing page</title><meta name="claude:search" content="A one-page website for a partnerships consultancy in sports, entertainment, media and tech. It opens with an animated logo and headline, then shows a scrolling client strip, an about section with a career timeline, services, image-led case studies with slideshows, a five-step process and a contact section. Dark and light bands with a sky-blue accent."><style>body{margin:0;background:#0b0c0e}</style></head><body><!-- ============================================================
+     CANFIELD ENTERTAINMENT CONSULTING — LANDING PAGE
+     Paste this whole block into ONE Squarespace Code Block.
+     Everything is scoped inside #cf-lp so your theme is untouched.
+     To edit text: search for the words and change them.
+     To add images: upload each file from the image pack to Squarespace,
+     then replace every PASTE-URL:filename with that image's link.
+     ============================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+#cf-lp{
+  --ink:#0b0c0e; --ink-2:#15171b; --paper:#f6f4ef; --white:#ffffff;
+  --blue:#59a8d8; --blue-deep:#2f7fb0; --muted:#8b9099; --line:rgba(255,255,255,.12);
+  --display:'Montserrat',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  font-family:var(--body); color:var(--ink); background:var(--paper);
+  line-height:1.6; -webkit-font-smoothing:antialiased; overflow:hidden;
+  width:100vw; position:relative; left:50%; margin-left:-50vw;
+}
+#cf-lp *,#cf-lp *::before,#cf-lp *::after{box-sizing:border-box;margin:0;padding:0}
+#cf-lp img{display:block;max-width:100%}
+#cf-lp a{color:inherit;text-decoration:none}
+#cf-lp .cf-wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+#cf-lp section{position:relative}
+#cf-lp .cf-eyebrow{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue-deep)}
+#cf-lp .cf-dark .cf-eyebrow{color:var(--blue)}
+#cf-lp h1,#cf-lp h2,#cf-lp h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-height:1.05;text-transform:uppercase}
+#cf-lp h2{font-size:clamp(32px,4.4vw,56px);margin:14px 0 22px}
+#cf-lp .cf-lead{font-size:clamp(17px,1.5vw,20px);max-width:640px;color:#3b3f46}
+#cf-lp .cf-dark{background:var(--ink);color:var(--white)}
+#cf-lp .cf-dark .cf-lead{color:#c3c7ce}
+#cf-lp .cf-btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:16px 26px;border-radius:999px;transition:transform .25s ease,background .25s ease,color .25s ease}
+#cf-lp .cf-btn-primary{background:var(--blue);color:var(--ink)}
+#cf-lp .cf-btn-primary:hover{background:var(--white);transform:translateY(-2px)}
+#cf-lp .cf-btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:var(--white)}
+#cf-lp .cf-btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+#cf-lp .cf-btn svg{width:16px;height:16px;transition:transform .25s ease}
+#cf-lp .cf-btn:hover svg{transform:translateX(4px)}
+
+/* ---------- HERO ---------- */
+#cf-lp .cf-hero{padding:120px 0 90px;min-height:88vh;display:flex;align-items:center}
+#cf-lp .cf-hero .cf-wrap{width:100%}
+#cf-lp .cf-hero h1{font-size:clamp(44px,7vw,96px);margin:20px 0 26px}
+#cf-lp .cf-hero h1 span{display:block}
+#cf-lp .cf-hero h1 .cf-accent{color:var(--blue)}
+#cf-lp .cf-hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+#cf-lp .cf-ring{position:relative;aspect-ratio:1;width:100%;max-width:440px;justify-self:end}
+#cf-lp .cf-ring svg{width:100%;height:100%;overflow:visible}
+#cf-lp .cf-ring .cf-ring-main{fill:none;stroke:var(--blue);stroke-width:34;stroke-linecap:round;stroke-dasharray:1100;stroke-dashoffset:1100}
+#cf-lp .cf-ring .cf-ring-thin{fill:none;stroke:var(--blue);stroke-width:4;stroke-linecap:round;opacity:.55;stroke-dasharray:420;stroke-dashoffset:420}
+#cf-lp.cf-js .cf-ring.is-in .cf-ring-main{animation:cfDraw 2.2s cubic-bezier(.65,0,.35,1) .3s forwards}
+#cf-lp.cf-js .cf-ring.is-in .cf-ring-thin{animation:cfDraw 1.6s cubic-bezier(.65,0,.35,1) 1.4s forwards}
+#cf-lp .cf-ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--display)}
+#cf-lp .cf-ring-label b{font-size:clamp(48px,6vw,84px);font-weight:900;line-height:1}
+#cf-lp .cf-ring-label small{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+#cf-lp .cf-glow{position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(89,168,216,.22),transparent 65%);right:-140px;top:50%;transform:translateY(-50%);pointer-events:none;animation:cfFloat 9s ease-in-out infinite}
+#cf-lp .cf-hero .cf-wrap{display:block}
+#cf-lp .cf-hero-main{max-width:900px}
+@property --cf-a{syntax:'<angle>';inherits:false;initial-value:0deg}
+#cf-lp .cf-lockup{display:flex;align-items:center;height:clamp(64px,9vw,112px);margin-bottom:clamp(36px,5vw,56px)}
+#cf-lp .cf-lk-ring{height:100%;width:auto;-webkit-mask:conic-gradient(from 135deg,#000 var(--cf-a),transparent 0);mask:conic-gradient(from 135deg,#000 var(--cf-a),transparent 0);--cf-a:360deg}
+#cf-lp .cf-lk-bar{display:block;width:clamp(2px,.25vw,4px);height:100%;background:#fff;margin:0 clamp(12px,1.6vw,22px);transform-origin:50% 50%}
+#cf-lp .cf-lk-word{height:80%;width:auto;max-width:calc(100% - 40%)}
+#cf-lp.cf-js .cf-lk-ring{--cf-a:0deg;animation:cfRing 1.7s cubic-bezier(.6,0,.3,1) .2s forwards}
+#cf-lp.cf-js .cf-lk-bar{transform:scaleY(0);animation:cfBar .5s cubic-bezier(.2,.8,.2,1) 1.7s forwards}
+#cf-lp.cf-js .cf-lk-word{clip-path:inset(0 100% 0 0);opacity:.2;animation:cfWord 1.1s cubic-bezier(.65,0,.35,1) 2s forwards}
+@keyframes cfRing{to{--cf-a:360deg}}
+@keyframes cfBar{to{transform:scaleY(1)}}
+@keyframes cfWord{to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes cfDraw{to{stroke-dashoffset:0}}
+@keyframes cfFloat{50%{transform:translateY(-54%) scale(1.06)}}
+
+/* ---------- MARQUEE ---------- */
+#cf-lp .cf-marquee{background:var(--ink-2);color:var(--white);padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+#cf-lp .cf-marquee-label{text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;font-family:var(--display);font-weight:600}
+#cf-lp .cf-track{display:flex;width:max-content;animation:cfScroll 42s linear infinite}
+#cf-lp .cf-marquee:hover .cf-track{animation-play-state:paused}
+#cf-lp .cf-track span{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.4vw,30px);text-transform:uppercase;letter-spacing:-.01em;padding:0 28px;white-space:nowrap;display:flex;align-items:center;gap:56px}
+#cf-lp .cf-track span::after{content:"";width:10px;height:10px;border-radius:50%;border:2.5px solid var(--blue)}
+ #cf-lp .cf-logo{display:flex;align-items:center;justify-content:center;height:64px;padding:0 40px;white-space:nowrap}
+#cf-lp .cf-logo img{height:46px;width:auto;max-width:230px;object-fit:contain;filter:brightness(0) invert(1);opacity:.85;transition:opacity .3s}
+#cf-lp .cf-logo:hover img{opacity:1}
+#cf-lp .cf-logo em{display:none;font-style:normal;font-family:var(--display);font-weight:800;font-size:clamp(18px,2vw,24px);text-transform:uppercase;letter-spacing:-.01em;color:var(--white)}
+#cf-lp .cf-logo.cf-nologo img{display:none}
+#cf-lp .cf-logo.cf-nologo em{display:block}
+@keyframes cfScroll{to{transform:translateX(-50%)}}
+
+/* ---------- ABOUT ---------- */
+#cf-lp .cf-about{padding:120px 0}
+#cf-lp .cf-about .cf-wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+#cf-lp .cf-about p+p{margin-top:16px}
+#cf-lp .cf-stats{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:44px;border-top:1px solid #dcd8cf}
+#cf-lp .cf-stat{padding:24px 20px 24px 0;border-bottom:1px solid #dcd8cf}
+#cf-lp .cf-stat:nth-child(odd){border-right:1px solid #dcd8cf}
+#cf-lp .cf-stat:nth-child(even){padding-left:24px}
+#cf-lp .cf-stat b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(34px,3.6vw,48px);line-height:1;color:var(--ink)}
+#cf-lp .cf-stat > span{display:block;font-size:14px;color:#5a5f68;margin-top:8px}
+#cf-lp .cf-timeline{position:relative;padding-left:34px}
+#cf-lp .cf-timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:#dcd8cf}
+#cf-lp .cf-timeline .cf-tl-fill{position:absolute;left:7px;top:6px;width:2px;height:0;background:var(--blue);transition:height 1.8s cubic-bezier(.65,0,.35,1)}
+#cf-lp .cf-timeline.is-in .cf-tl-fill{height:calc(100% - 12px)}
+#cf-lp .cf-tl-item{position:relative;padding:0 0 26px}
+#cf-lp .cf-tl-item:last-child{padding-bottom:0}
+#cf-lp .cf-tl-item::before{content:"";position:absolute;left:-34px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--blue)}
+#cf-lp .cf-tl-item small{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.14em;color:var(--blue-deep)}
+#cf-lp .cf-tl-item h3{font-size:20px;margin:4px 0 4px;text-transform:none;letter-spacing:-.01em}
+#cf-lp .cf-tl-item p{font-size:15px;color:#5a5f68}
+#cf-lp .cf-tl-item.cf-now::before{background:var(--blue)}
+
+/* ---------- SERVICES ---------- */
+#cf-lp .cf-services{padding:110px 0;background:var(--white)}
+#cf-lp .cf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e4e1da;border:1px solid #e4e1da;margin-top:56px}
+#cf-lp .cf-card{background:var(--white);padding:36px 30px 40px;position:relative;overflow:hidden;transition:background .35s ease}
+#cf-lp .cf-card::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--blue);transition:width .45s ease}
+#cf-lp .cf-card:hover{background:#f3f8fb}
+#cf-lp .cf-card:hover::after{width:100%}
+#cf-lp .cf-card .cf-num{font-family:var(--display);font-weight:800;font-size:13px;color:var(--blue-deep);letter-spacing:.1em}
+#cf-lp .cf-card h3{font-size:21px;margin:18px 0 10px;text-transform:none;letter-spacing:-.01em;line-height:1.2}
+#cf-lp .cf-card p{font-size:15px;color:#5a5f68}
+
+/* ---------- WORK ---------- */
+#cf-lp .cf-work{padding:120px 0}
+#cf-lp .cf-feature{display:grid;grid-template-columns:1.2fr 1fr;gap:0;margin-top:56px;background:var(--ink-2);border-radius:20px;overflow:hidden}
+#cf-lp .cf-slides{position:relative;min-height:420px;background:#000}
+#cf-lp .cf-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.2s ease,transform 6s ease}
+#cf-lp .cf-slides img.is-active{opacity:1;transform:scale(1)}
+#cf-lp .cf-slides .cf-cap{position:absolute;left:18px;bottom:16px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:rgba(0,0,0,.55);padding:6px 10px;border-radius:6px;color:#fff;font-family:var(--display);font-weight:600}
+#cf-lp .cf-dots{position:absolute;right:18px;bottom:18px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:7px;max-width:60%}
+#cf-lp .cf-dots button{width:8px;height:8px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.45);cursor:pointer;transition:background .3s,transform .3s}
+#cf-lp .cf-dots button.is-active{background:var(--blue);transform:scale(1.3)}
+#cf-lp .cf-feature-body{padding:48px 44px}
+#cf-lp .cf-tag{display:inline-block;font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);border:1px solid rgba(89,168,216,.45);padding:6px 12px;border-radius:999px}
+#cf-lp .cf-feature-body h3{font-size:clamp(26px,2.6vw,36px);margin:20px 0 14px}
+#cf-lp .cf-feature-body p{color:#c3c7ce;font-size:16px}
+#cf-lp .cf-partners{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:#c3c7ce}
+#cf-lp .cf-partners b{display:block;font-family:var(--display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+#cf-lp .cf-cases{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:24px}
+#cf-lp .cf-case{background:var(--white);border:1px solid #e4e1da;border-radius:20px;padding:36px 34px;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+#cf-lp .cf-case:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(11,12,14,.25);border-color:var(--blue)}
+#cf-lp .cf-case .cf-tag{color:var(--blue-deep);border-color:rgba(47,127,176,.35)}
+#cf-lp .cf-case h3{font-size:24px;margin:18px 0 10px}
+#cf-lp .cf-case p{font-size:15px;color:#5a5f68}
+#cf-lp .cf-result{margin-top:22px;padding-top:18px;border-top:1px solid #ebe8e1;font-family:var(--display);font-weight:800;font-size:18px;color:var(--ink);text-transform:uppercase;letter-spacing:-.01em}
+#cf-lp .cf-result small{display:block;font-family:var(--body);font-weight:500;font-size:13px;letter-spacing:0;text-transform:none;color:#5a5f68;margin-top:2px}
+
+ #cf-lp .cf-more{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:24px}
+#cf-lp .cf-mini{border-top:3px solid var(--blue);padding:0 4px 0}
+#cf-lp .cf-mini-img{width:calc(100% + 8px);margin:0 -4px 18px;height:170px;object-fit:cover;filter:saturate(.9);transition:transform .5s ease,filter .5s ease}
+#cf-lp .cf-mini:hover .cf-mini-img{filter:saturate(1.1)}
+#cf-lp .cf-mini small{font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep)}
+#cf-lp .cf-mini h3{font-size:18px;margin:8px 0 8px;text-transform:none;letter-spacing:-.01em;line-height:1.25}
+#cf-lp .cf-mini p{font-size:14px;color:#5a5f68}
+#cf-lp .cf-more-head{margin-top:64px;font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
+
+#cf-lp .cf-case-media{position:relative;min-height:0;height:240px;margin:-36px -34px 28px;border-radius:20px 20px 0 0;overflow:hidden;background:#0b0c0e}
+#cf-lp .cf-case-media .cf-dots{right:14px;bottom:12px}
+#cf-lp .cf-mini-media{position:relative;height:170px;min-height:0;margin:0 -4px 18px;background:#000}
+#cf-lp .cf-mini-media .cf-dots{right:10px;bottom:10px}
+#cf-lp .cf-mini-art{display:block;width:calc(100% + 8px);height:170px;margin:0 -4px 18px}
+/* ---------- PROCESS ---------- */
+#cf-lp .cf-process{padding:120px 0 130px}
+#cf-lp .cf-steps{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:70px}
+#cf-lp .cf-steps-line{position:absolute;left:0;right:0;top:27px;height:2px;background:var(--line)}
+#cf-lp .cf-steps-line i{position:absolute;left:0;top:0;height:100%;width:0;background:var(--blue);transition:width 2.4s cubic-bezier(.65,0,.35,1)}
+#cf-lp .cf-steps.is-in .cf-steps-line i{width:100%}
+#cf-lp .cf-step{position:relative}
+#cf-lp .cf-step-dot{width:56px;height:56px;border-radius:50%;background:var(--ink);border:2px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:16px;position:relative;z-index:1;transition:border-color .5s ease,background .5s ease,color .5s ease}
+#cf-lp .cf-steps.is-in .cf-step-dot{border-color:var(--blue);background:var(--blue);color:var(--ink)}
+#cf-lp .cf-steps.is-in .cf-step:nth-child(2) .cf-step-dot{transition-delay:.1s}
+#cf-lp .cf-steps.is-in .cf-step:nth-child(3) .cf-step-dot{transition-delay:.6s}
+#cf-lp .cf-steps.is-in .cf-step:nth-child(4) .cf-step-dot{transition-delay:1.1s}
+#cf-lp .cf-steps.is-in .cf-step:nth-child(5) .cf-step-dot{transition-delay:1.6s}
+#cf-lp .cf-steps.is-in .cf-step:nth-child(6) .cf-step-dot{transition-delay:2.1s}
+#cf-lp .cf-step h3{font-size:20px;margin:26px 0 10px}
+#cf-lp .cf-step p{font-size:15px;color:#aeb3bb}
+
+/* ---------- CTA ---------- */
+#cf-lp .cf-cta{padding:120px 0;background:var(--blue);color:var(--ink);text-align:center;overflow:hidden}
+#cf-lp .cf-cta h2{font-size:clamp(38px,6vw,80px);margin:16px auto 22px;max-width:900px}
+#cf-lp .cf-cta .cf-eyebrow{color:var(--ink);opacity:.7}
+#cf-lp .cf-cta p{font-size:19px;max-width:560px;margin:0 auto}
+#cf-lp .cf-cta .cf-btn-primary{background:var(--ink);color:var(--white);margin-top:36px}
+#cf-lp .cf-cta .cf-btn-primary:hover{background:var(--white);color:var(--ink)}
+#cf-lp .cf-cta-links{margin-top:22px;font-size:15px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+#cf-lp .cf-cta-links a{border-bottom:1.5px solid rgba(11,12,14,.35);padding-bottom:2px}
+#cf-lp .cf-cta-links a:hover{border-color:var(--ink)}
+#cf-lp .cf-cta-ring{position:absolute;width:520px;height:520px;border-radius:50%;border:40px solid rgba(255,255,255,.14);left:-180px;bottom:-260px;animation:cfSpin 40s linear infinite}
+#cf-lp .cf-cta-ring.r2{left:auto;right:-160px;top:-240px;bottom:auto;width:420px;height:420px;border-width:24px}
+@keyframes cfSpin{to{transform:rotate(360deg)}}
+
+/* ---------- REVEAL ---------- */
+#cf-lp.cf-js .cf-reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+#cf-lp.cf-js .cf-reveal.is-in{opacity:1;transform:none}
+#cf-lp.cf-js .cf-d1{transition-delay:.12s}
+#cf-lp.cf-js .cf-d2{transition-delay:.24s}
+#cf-lp.cf-js .cf-d3{transition-delay:.36s}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:900px){
+  #cf-lp .cf-wrap{padding:0 22px}
+  #cf-lp .cf-hero{min-height:auto;padding:90px 0 70px}
+  #cf-lp .cf-about .cf-wrap,#cf-lp .cf-feature{grid-template-columns:1fr}
+  #cf-lp .cf-about .cf-wrap{gap:56px}
+  #cf-lp .cf-grid{grid-template-columns:1fr 1fr}
+  #cf-lp .cf-cases{grid-template-columns:1fr}
+  #cf-lp .cf-more{grid-template-columns:1fr 1fr}
+  #cf-lp .cf-slides{min-height:280px}
+  #cf-lp .cf-feature-body{padding:34px 26px}
+  #cf-lp .cf-steps{grid-template-columns:1fr;gap:34px}
+  #cf-lp .cf-steps-line{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  #cf-lp .cf-steps-line i{width:100%!important;height:0;transition:height 2.4s cubic-bezier(.65,0,.35,1)}
+  #cf-lp .cf-steps.is-in .cf-steps-line i{height:100%}
+  #cf-lp .cf-step{display:grid;grid-template-columns:56px 1fr;column-gap:22px}
+  #cf-lp .cf-step h3{margin:12px 0 6px}
+  #cf-lp .cf-step-dot{grid-row:span 2}
+}
+@media (max-width:560px){
+  #cf-lp .cf-grid,#cf-lp .cf-more{grid-template-columns:1fr}
+  #cf-lp .cf-about,#cf-lp .cf-services,#cf-lp .cf-work,#cf-lp .cf-process,#cf-lp .cf-cta{padding:80px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  #cf-lp *{animation:none!important;transition:none!important}
+  #cf-lp.cf-js .cf-reveal{opacity:1;transform:none}
+  #cf-lp.cf-js .cf-lk-ring{--cf-a:360deg}#cf-lp.cf-js .cf-lk-bar{transform:none}#cf-lp.cf-js .cf-lk-word{clip-path:none;opacity:1}
+  #cf-lp .cf-timeline .cf-tl-fill{height:calc(100% - 12px)}
+  #cf-lp .cf-steps-line i{width:100%}
+}
+</style>
+
+<div id="cf-lp">
+
+  <!-- HERO -->
+  <section class="cf-hero cf-dark">
+    <div class="cf-glow" aria-hidden="true"></div>
+    <div class="cf-wrap">
+      <div class="cf-hero-main">
+        <div class="cf-lockup" role="img" aria-label="Canfield Entertainment Consulting">
+          <img class="cf-lk-ring" src="img/logo-ring.png" alt="">
+          <span class="cf-lk-bar"></span>
+          <img class="cf-lk-word" src="img/logo-wordmark.png" alt="">
+        </div>
+        <h1 class="cf-reveal cf-d1">
+          <span>Partnerships</span>
+          <span>people</span>
+          <span class="cf-accent">show up for.</span>
+        </h1>
+        <p class="cf-lead cf-reveal cf-d2">We build and sell brand partnerships across sports, entertainment, media and tech, from strategy and positioning through to the signed deal, the activation and the renewal.</p>
+        <div class="cf-hero-actions cf-reveal cf-d3">
+          <a class="cf-btn cf-btn-primary" href="mailto:joel@canfield.consulting">Start a conversation
+            <svg viewBox="0 0 16 16" fill="none"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="2"/></svg></a>
+          <a class="cf-btn cf-btn-ghost" href="#cf-work">See the work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="cf-marquee" aria-label="Organizations our team has worked with">
+    <div class="cf-marquee-label">Brands and properties we've worked with</div>
+    <div class="cf-track">
+      <!-- LOGOS: replace each LOGO-URL-... with the image link for that brand. Brands without a link show their name. -->
+      <span class="cf-logo"><img src="LOGO-URL-LIVE-NATION" alt="Live Nation"><em>Live Nation</em></span><span class="cf-logo"><img src="LOGO-URL-AEG" alt="AEG"><em>AEG</em></span><span class="cf-logo"><img src="LOGO-URL-CIRQUE-DU-SOLEIL" alt="Cirque du Soleil"><em>Cirque du Soleil</em></span><span class="cf-logo"><img src="LOGO-URL-MTV" alt="MTV"><em>MTV</em></span><span class="cf-logo"><img src="img/logo-iheart.png" alt="iHeartRadio"><em>iHeartRadio</em></span><span class="cf-logo"><img src="img/logo-astonmartin.png" alt="Aston Martin F1"><em>Aston Martin F1</em></span><span class="cf-logo"><img src="LOGO-URL-UBISOFT" alt="Ubisoft"><em>Ubisoft</em></span><span class="cf-logo"><img src="LOGO-URL-MANCHESTER-UNITED" alt="Manchester United"><em>Manchester United</em></span><span class="cf-logo"><img src="LOGO-URL-NBPA" alt="NBPA"><em>NBPA</em></span><span class="cf-logo"><img src="LOGO-URL-ONETEAM-PARTNERS" alt="OneTeam Partners"><em>OneTeam Partners</em></span><span class="cf-logo"><img src="img/logo-deluxe.png" alt="Deluxe"><em>Deluxe</em></span><span class="cf-logo"><img src="LOGO-URL-YAHOO" alt="Yahoo!"><em>Yahoo!</em></span><span class="cf-logo"><img src="LOGO-URL-BMG" alt="BMG"><em>BMG</em></span><span class="cf-logo"><img src="LOGO-URL-POLLEN" alt="Pollen"><em>Pollen</em></span><span class="cf-logo"><img src="LOGO-URL-TAYLGATE-24" alt="Taylgate '24"><em>Taylgate '24</em></span>
+      <span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-LIVE-NATION" alt="Live Nation"><em>Live Nation</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-AEG" alt="AEG"><em>AEG</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-CIRQUE-DU-SOLEIL" alt="Cirque du Soleil"><em>Cirque du Soleil</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-MTV" alt="MTV"><em>MTV</em></span><span class="cf-logo" aria-hidden="true"><img src="img/logo-iheart.png" alt="iHeartRadio"><em>iHeartRadio</em></span><span class="cf-logo" aria-hidden="true"><img src="img/logo-astonmartin.png" alt="Aston Martin F1"><em>Aston Martin F1</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-UBISOFT" alt="Ubisoft"><em>Ubisoft</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-MANCHESTER-UNITED" alt="Manchester United"><em>Manchester United</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-NBPA" alt="NBPA"><em>NBPA</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-ONETEAM-PARTNERS" alt="OneTeam Partners"><em>OneTeam Partners</em></span><span class="cf-logo" aria-hidden="true"><img src="img/logo-deluxe.png" alt="Deluxe"><em>Deluxe</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-YAHOO" alt="Yahoo!"><em>Yahoo!</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-BMG" alt="BMG"><em>BMG</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-POLLEN" alt="Pollen"><em>Pollen</em></span><span class="cf-logo" aria-hidden="true"><img src="LOGO-URL-TAYLGATE-24" alt="Taylgate '24"><em>Taylgate '24</em></span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="cf-about" id="cf-about">
+    <div class="cf-wrap">
+      <div>
+        <div class="cf-eyebrow cf-reveal">About</div>
+        <h2 class="cf-reveal cf-d1">Built from inside the business.</h2>
+        <div class="cf-reveal cf-d2">
+          <p class="cf-lead">Canfield is led by Joel Wolinsky, who spent 18+ years selling and running partnerships at the companies brands most want to work with.</p>
+          <p>That means we know both sides of the table: how rights holders package and price what they have, and what brands actually need before they sign. We stay with the deal after it closes, through activation, reporting, renewal and growth.</p>
+        </div>
+        <div class="cf-stats cf-reveal cf-d3">
+          <div class="cf-stat"><b>$<span data-count="2">2</span>M+</b><span>Partnership revenue for iHeartRadio in under nine months</span></div>
+          <div class="cf-stat"><b><span data-count="100">100</span>+</b><span>Brands connected each year at Live Nation</span></div>
+          <div class="cf-stat"><b>$<span data-count="10">10</span>M+</b><span>Net contribution delivered at Cirque du Soleil</span></div>
+          <div class="cf-stat"><b>$5M+</b><span>Deal sizes, from $250K up to $5M+</span></div>
+        </div>
+      </div>
+      <div class="cf-timeline cf-reveal cf-d2">
+        <div class="cf-tl-fill"></div>
+        <div class="cf-tl-item cf-now"><small>2017 – Today</small><h3>Canfield</h3><p>Partnership strategy and sales for brands, rights holders, media and tech.</p></div>
+        <div class="cf-tl-item"><small>2013 – 2017</small><h3>Live Nation</h3><p>VP, Media &amp; Sponsorship.</p></div>
+        <div class="cf-tl-item"><small>2012 – 2013</small><h3>AEG</h3><p>Director, Global Partnerships.</p></div>
+        <div class="cf-tl-item"><small>2009 – 2012</small><h3>Cirque du Soleil</h3><p>Manager, Global Corporate Alliances, across EMEA and Asia-Pacific tours.</p></div>
+        <div class="cf-tl-item"><small>2006 – 2009</small><h3>MTV</h3><p>Multinational partnerships, including the MTV EMAs.</p></div>
+        <div class="cf-tl-item"><small>2005 – 2006</small><h3>Yahoo!</h3><p>Closed Yahoo! Music's first European content partnership.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="cf-services" id="cf-services">
+    <div class="cf-wrap">
+      <div class="cf-eyebrow cf-reveal">What we do</div>
+      <h2 class="cf-reveal cf-d1">Every stage of the partnership.</h2>
+      <div class="cf-grid">
+        <div class="cf-card cf-reveal"><div class="cf-num">01</div><h3>Partnership strategy &amp; positioning</h3><p>Find what makes a property valuable to brands, and the story that sells it.</p></div>
+        <div class="cf-card cf-reveal cf-d1"><div class="cf-num">02</div><h3>Sponsorship sales &amp; packaging</h3><p>Turn inventory into packages, price them, and take them to the right buyers.</p></div>
+        <div class="cf-card cf-reveal cf-d2"><div class="cf-num">03</div><h3>Brand partnerships &amp; campaigns</h3><p>Partnerships and integrated campaigns built around a brand's business goals.</p></div>
+        <div class="cf-card cf-reveal"><div class="cf-num">04</div><h3>Media, streaming &amp; platform strategy</h3><p>Commercial strategy for media companies, streaming services and digital platforms.</p></div>
+        <div class="cf-card cf-reveal cf-d1"><div class="cf-num">05</div><h3>Fan, experiential &amp; immersive</h3><p>Live and immersive experiences that audiences seek out and brands want to join.</p></div>
+        <div class="cf-card cf-reveal cf-d2"><div class="cf-num">06</div><h3>Reporting, renewals &amp; growth</h3><p>Partner reporting and account management that keep sponsors renewing and growing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="cf-work" id="cf-work">
+    <div class="cf-wrap">
+      <div class="cf-eyebrow cf-reveal">Case studies</div>
+      <h2 class="cf-reveal cf-d1">Selected work.</h2>
+
+      <div class="cf-feature cf-dark cf-reveal">
+        <div class="cf-slides">
+          <img class="is-active" src="img/tv-key-art.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-render-arcade.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-render-makeup.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-render-food.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-01.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-02.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-03.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-04.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-05.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-06.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-07.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-09.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-10.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-11.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-12.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-13.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-14.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-15.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-16.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-photo-17.jpg" alt="Toronto's Version: Taylgate '24">
+          <img src="img/tv-venue-plan.jpg" alt="Toronto's Version: Taylgate '24" style="object-fit:contain;background:#f3e9f1">
+          <div class="cf-cap">Taylgate '24</div>
+          <div class="cf-dots"></div>
+        </div>
+        <div class="cf-feature-body">
+          <span class="cf-tag">Fan experience · Nov 14–23, 2024</span>
+          <h3>Toronto's Version: Taylgate '24</h3>
+          <p>We co-founded and co-produced the biggest indoor Taylgate in Toronto: ten days in the North Halls of the Metro Toronto Convention Centre, steps from the Taylor Swift residency at Rogers Centre. Themed zones included an arcade, a pre-show makeup studio and a food court, and we built the brand partnerships that brought it to life.</p>
+          <div class="cf-partners"><b>Partners</b>Labatt · Jarritos · M·A·C Cosmetics · Campbell's · Michaels · HarperCollins</div>
+        </div>
+      </div>
+
+      <div class="cf-cases">
+        <article class="cf-case cf-reveal">
+          <div class="cf-slides cf-case-media">
+            <img class="is-active" src="img/iheart-01.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-02.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-03.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-04.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-05.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-06.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-07.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-08.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-09.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-10.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-11.jpg" alt="iHeartRadio live event">
+            <img src="img/iheart-12.jpg" alt="iHeartRadio live event">
+            <div class="cf-dots"></div>
+          </div>
+                    <span class="cf-tag">Audio &amp; live events</span>
+          <h3>iHeartRadio</h3>
+          <p>Built the go-to-market sales strategy for iHeartRadio's tentpole events, combining its media reach with its event network to bring on a series of new partners.</p>
+          <div class="cf-result">$2M+ generated<small>in under nine months</small></div>
+        </article>
+        <article class="cf-case cf-reveal cf-d1">
+          <div class="cf-slides cf-case-media">
+            <img class="is-active" src="img/amf1-01.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-02.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-03.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-04.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-05.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-06.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-07.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-08.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-09.jpg" alt="Aston Martin F1">
+            <img src="img/amf1-10.jpg" alt="Aston Martin F1">
+            <div class="cf-dots"></div>
+          </div>
+                    <span class="cf-tag">Motorsport</span>
+          <h3>Aston Martin F1</h3>
+          <p>Developed the North American sales strategy and category partnerships for the team.</p>
+          <div class="cf-result">North American strategy<small>and category partnerships</small></div>
+        </article>
+        <article class="cf-case cf-reveal">
+          <div class="cf-slides cf-case-media">
+            <img class="is-active" src="img/ubisoft-01.jpg" alt="Live entertainment crowd">
+            <img src="img/ubisoft-02.jpg" alt="Live entertainment crowd">
+            <img src="img/ubisoft-03.jpg" alt="Live entertainment crowd">
+            <img src="img/ubisoft-04.jpg" alt="Live entertainment crowd">
+            <div class="cf-dots"></div>
+          </div>
+          <span class="cf-tag">Gaming &amp; immersive</span>
+          <h3>Ubisoft</h3>
+          <p>Assessed the sponsorship opportunity for Ubisoft's first move into immersive experiences, and built the sales and marketing program for Just Dance Live, its touring property, with teams in Paris, London and New York.</p>
+          <div class="cf-result">Just Dance Live tour<small>Los Angeles · Miami · Chicago · Houston</small></div>
+        </article>
+        <article class="cf-case cf-reveal cf-d1">
+          <div class="cf-slides cf-case-media">
+            <img class="is-active" src="img/deluxe-01.jpg" alt="Deluxe Entertainment">
+            <img src="img/deluxe-02.jpg" alt="Deluxe Entertainment">
+            <img src="img/deluxe-03.jpg" alt="Deluxe Entertainment">
+            <img src="img/deluxe-04.jpg" alt="Deluxe Entertainment">
+            <img src="img/deluxe-05.jpg" alt="Deluxe Entertainment">
+            <div class="cf-dots"></div>
+          </div>
+                    <span class="cf-tag">Streaming &amp; tech</span>
+          <h3>Deluxe Entertainment</h3>
+          <p>Advised on commercial strategy for streaming, content management, native apps, authentication and content security.</p>
+          <div class="cf-result">Platform sales strategy<small>2021 – 2022</small></div>
+        </article>
+      </div>
+
+      <div class="cf-more-head cf-reveal">More projects</div>
+      <div class="cf-more">
+        <div class="cf-mini cf-reveal"><img class="cf-mini-img" src="img/bmg-01.jpg" alt="BMG recording artist" style="object-position:50% 35%"><small>Music</small><h3>BMG</h3><p>Audited the sponsorship potential of BMG's artist roster and built an artist endorsement and branded-content platform.</p></div>
+        <div class="cf-mini cf-reveal cf-d1"><div class="cf-slides cf-mini-media"><img class="is-active" src="img/lndmrk-01.jpg" alt="MURAL Festival"><img src="img/lndmrk-02.jpg" alt="MURAL Festival"><img src="img/lndmrk-03.jpg" alt="MURAL Festival"><img src="img/lndmrk-04.jpg" alt="MURAL Festival"><img src="img/lndmrk-05.jpg" alt="MURAL Festival"><img src="img/lndmrk-06.jpg" alt="MURAL Festival"><div class="cf-dots"></div></div><small>Art &amp; culture</small><h3>LNDMRK &amp; Mural Festival</h3><p>Led US sales and international expansion for the Montreal agency, including Mural Festival talks in Los Angeles and Nashville.</p></div>
+        <div class="cf-mini cf-reveal cf-d2"><img class="cf-mini-img" src="img/nbacon-01.jpg" alt="Fans lining up at NBA Con 2023 in Las Vegas" style="object-position:50% 40%"><small>Fan experience · Summer 2023</small><h3>NBACon</h3><p>[Add project description: Canfield's role in the NBA's first fan experience.]</p></div>
+        <div class="cf-mini cf-reveal cf-d3"><div class="cf-slides cf-mini-media"><img class="is-active" src="img/opera-01.jpg" alt="Another Brick in the Wall: The Opera"><img src="img/opera-02.jpg" alt="Another Brick in the Wall: The Opera"><img src="img/opera-03.jpg" alt="Another Brick in the Wall: The Opera"><img src="img/opera-04.jpg" alt="Another Brick in the Wall: The Opera"><img src="img/opera-05.jpg" alt="Another Brick in the Wall: The Opera"><div class="cf-dots"></div></div><small>Live &amp; touring</small><h3>Another Brick in the Wall: The Opera</h3><p>Repositioned the production from a residency into a touring property, and led talks with promoters and festivals.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="cf-process cf-dark" id="cf-process">
+    <div class="cf-wrap">
+      <div class="cf-eyebrow cf-reveal">How we work</div>
+      <h2 class="cf-reveal cf-d1">From first call to renewal.</h2>
+      <p class="cf-lead cf-reveal cf-d2">Five stages, one team. We stay on the partnership from the first conversation to the renewal.</p>
+      <div class="cf-steps">
+        <div class="cf-steps-line"><i></i></div>
+        <div class="cf-step"><div class="cf-step-dot">01</div><h3>Discover</h3><p>Goals, audiences, assets and the market: what you have and who should want it.</p></div>
+        <div class="cf-step"><div class="cf-step-dot">02</div><h3>Package</h3><p>Shape the story, the inventory and the pricing into partnerships brands can say yes to.</p></div>
+        <div class="cf-step"><div class="cf-step-dot">03</div><h3>Sell</h3><p>Target the right partners, pitch, negotiate and close.</p></div>
+        <div class="cf-step"><div class="cf-step-dot">04</div><h3>Activate</h3><p>Bring the partnership to life across events, content and experiences.</p></div>
+        <div class="cf-step"><div class="cf-step-dot">05</div><h3>Report &amp; renew</h3><p>Measure what it delivered, report it clearly, and grow it next season.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cf-cta" id="cf-contact">
+    <div class="cf-cta-ring" aria-hidden="true"></div>
+    <div class="cf-cta-ring r2" aria-hidden="true"></div>
+    <div class="cf-wrap">
+      <div class="cf-eyebrow cf-reveal">Let's talk</div>
+      <h2 class="cf-reveal cf-d1">Planning partnerships for 2027?</h2>
+      <p class="cf-reveal cf-d2">Tell us what you're building. We'll tell you how we'd sell it.</p>
+      <a class="cf-btn cf-btn-primary cf-reveal cf-d3" href="mailto:joel@canfield.consulting">Start a conversation
+        <svg viewBox="0 0 16 16" fill="none"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="2"/></svg></a>
+      <div class="cf-cta-links cf-reveal cf-d3">
+        <a href="https://www.linkedin.com/company/canfieldentertainmentconsulting" target="_blank" rel="noopener">Follow us on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('cf-lp'); if(!root) return;
+  root.classList.add('cf-js');
+  function fit(){ var w=document.documentElement.clientWidth; root.style.width=w+'px'; root.style.marginLeft=(-w/2)+'px'; }
+  fit(); window.addEventListener('resize',fit);
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function countUp(el){
+    var end=parseFloat(el.getAttribute('data-count')); if(reduce){el.textContent=end;return;}
+    var start=null,dur=1600;
+    function step(t){ if(!start) start=t; var p=Math.min((t-start)/dur,1); var e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(end*e); if(p<1) requestAnimationFrame(step); }
+    el.textContent='0'; requestAnimationFrame(step);
+  }
+
+  var targets=root.querySelectorAll('.cf-reveal,.cf-timeline,.cf-steps');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        en.target.classList.add('is-in');
+        en.target.querySelectorAll('[data-count]').forEach(countUp);
+        io.unobserve(en.target);
+      });
+    },{threshold:.18,rootMargin:'0px 0px -40px 0px'});
+    targets.forEach(function(t){io.observe(t);});
+  } else { targets.forEach(function(t){t.classList.add('is-in');}); }
+
+
+  // Logos: show the brand name wherever no logo link has been added yet
+  root.querySelectorAll('.cf-logo img').forEach(function(img){
+    function off(){ img.parentNode.classList.add('cf-nologo'); }
+    var s=img.getAttribute('src')||'';
+    if(!s || s.indexOf('LOGO-URL-')===0){ off(); return; }
+    img.addEventListener('error',off);
+    if(img.complete && img.naturalWidth===0) off();
+  });
+
+  // Slideshows (Taylgate feature and each case study)
+  root.querySelectorAll('.cf-slides').forEach(function(box){
+    var imgs=box.querySelectorAll('img'), dots=box.querySelector('.cf-dots'), i=0, timer;
+    if(imgs.length<2 || !dots) return;
+    imgs.forEach(function(_,n){ var b=document.createElement('button'); b.setAttribute('aria-label','Show image '+(n+1));
+      if(n===0) b.className='is-active'; b.addEventListener('click',function(){go(n);restart();}); dots.appendChild(b); });
+    function go(n){ imgs[i].classList.remove('is-active'); dots.children[i].classList.remove('is-active');
+      i=n; imgs[i].classList.add('is-active'); dots.children[i].classList.add('is-active'); }
+    function restart(){ clearInterval(timer); if(!reduce) timer=setInterval(function(){go((i+1)%imgs.length);},4000+Math.random()*1500); }
+    restart();
+  });
+})();
+</script>
+</body></html>
